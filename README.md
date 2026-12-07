@@ -36,9 +36,9 @@ Ready to relocate immediately to Germany, Netherlands, UK, Austria, Belgium, or 
 
 ## 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Gbolahanomotosho&show_icons=true&theme=dark)
+![GitHub stats](https://github-readme-stats.anuraghazra1.vercel.app/api?username=Gbolahanomotosho&show_icons=true&theme=dark&hide_border=true&count_private=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Gbolahanomotosho&layout=compact&theme=dark)
+![Top Langs](https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=Gbolahanomotosho&layout=compact&theme=dark&hide_border=true)
 
 ---
 
