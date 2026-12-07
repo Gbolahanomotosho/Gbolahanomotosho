@@ -48,7 +48,7 @@ Ready to relocate immediately to Germany, Netherlands, UK, Austria, Belgium, or 
 |----------|--------|
 | **Do I need a degree recognition?** | **NO.** Allows IT professionals without a degree to
 work in EU if they have 3+ years experience. |
-| **Do I have 3+ years IT experience?** | **YES.** 7+ years across cybersecurity, software dev, and AI/ML. |
+| **Do I have 3+ years IT experience?** | **YES.** 8+ years across cybersecurity, software dev, and AI/ML. |
 | **What do I need from an employer?** | A signed employment contract. I handle the visa process. |
 | **Timeline from offer to arrival?** | 4–12 weeks. |
 
