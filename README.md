@@ -57,7 +57,7 @@ work in EU if they have 3+ years experience. |
 ## 📫 Contact
 
 - **Email:** hammedg621@gmail.com
-- **LinkedIn:** [linkedin.com/in/gbolahan-omotosho](https://www.linkedin.com/in/gbolahan-omotosho)
+- **LinkedIn:** [linkedin.com/in/gbolahan-omotosho](https://www.linkedin.com/in/gbolahan-omotosho-9b407a373?utm_source=share_via&utm_content=profile&utm_medium=member_android)
   
 
 **I am actively seeking:** Cybersecurity Engineer, Software Developer, or AI/ML Engineer roles in UK, Germany, Netherlands, Austria, Belgium, or anywhere in EU. Ready to relocate immediately.
